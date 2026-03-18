@@ -19,7 +19,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ================== KONFIGURACE ==================
-BOT_TOKEN = "TVŮJ_BOT_TOKEN"            # od @BotFather
+BOT_TOKEN = "8514852844:AAFP5pYdkbOFIieo3oGEvhM3sDGJX7yVKKY"            # od @BotFather
 ADMIN_ID = 7983404966                    # 👈 změněno na tvé ID
 ITEMS_FILE = "items.json"                 # soubor s položkami
 # =================================================
